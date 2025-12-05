@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tin tức &amp; Thông báo - Liên đoàn Ô tô Thể thao Việt Nam</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <img
+          src="assets/images/logo-vmf-white-on-blue.png"
+          alt="Liên đoàn Ô tô Thể thao Việt Nam"
+          class="logo-img"
+        />
+      </div>
+      <button class="nav-toggle" aria-label="Mở / đóng menu">
+        ☰
+      </button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="giai-dau-su-kien.html">Giải đấu &amp; Sự kiện</a></li>
+          <li><a href="dieu-le-van-ban.html">Điều lệ &amp; Văn bản</a></li>
+          <li><a href="tin-tuc-thong-bao.html" class="active">Tin tức &amp; Thông báo</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" style="padding:3.5rem 0 3rem;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Tin tức &amp; Thông báo</h2>
+        <p>
+          Tổng hợp các thông báo chính thức, tin tức giải đấu, kết quả và hoạt động
+          của Liên đoàn Ô tô Thể thao Việt Nam.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Danh sách tin -->
+    <section class="section" id="news-list-page">
+      <div class="container">
+        <div class="news-list">
+          <!-- Bạn có thể nhân bản block news-item này cho từng bài -->
+          <article class="news-item">
+            <span class="news-date">15/12/2025</span>
+            <h3 class="news-title">
+              Thông báo tổ chức mùa giải Giải Vô địch Gymkhana Việt Nam 2025
+            </h3>
+            <p class="news-summary">
+              Liên đoàn Ô tô Thể thao Việt Nam thông báo kế hoạch tổ chức mùa giải
+              Giải Vô địch Gymkhana Việt Nam 2025 với hệ thống chặng thi đấu tại
+              một số địa phương trên cả nước...
+            </p>
+            <a href="#" class="news-link">Xem chi tiết</a>
+          </article>
+
+          <article class="news-item">
+            <span class="news-date">01/12/2025</span>
+            <h3 class="news-title">
+              Cập nhật điều lệ và quy định kỹ thuật cho các giải đấu năm 2025
+            </h3>
+            <p class="news-summary">
+              Một số điều chỉnh về phân hạng xe, yêu cầu an toàn, trang thiết bị bắt buộc
+              và quy trình kiểm tra kỹ thuật được áp dụng từ mùa giải 2025...
+            </p>
+            <a href="#" class="news-link">Xem chi tiết</a>
+          </article>
+
+          <article class="news-item">
+            <span class="news-date">20/11/2025</span>
+            <h3 class="news-title">
+              Thông báo mở đăng ký khóa tập huấn trọng tài và cán bộ kỹ thuật
+            </h3>
+            <p class="news-summary">
+              Khóa tập huấn dành cho lực lượng trọng tài và cán bộ kỹ thuật nhằm nâng cao
+              trình độ chuyên môn, thống nhất quy trình làm việc tại các giải đấu ô tô thể thao.
+            </p>
+            <a href="#" class="news-link">Xem chi tiết</a>
+          </article>
+
+          <article class="news-item">
+            <span class="news-date">05/11/2025</span>
+            <h3 class="news-title">
+              Thông cáo kết quả Giải Đua Xe Địa Hình Đối Kháng 2025 (chặng 1)
+            </h3>
+            <p class="news-summary">
+              Kết quả xếp hạng các phân hạng xe, trao giải cá nhân và đồng đội,
+              cùng một số hình ảnh nổi bật của chặng thi đấu đầu tiên.
+            </p>
+            <a href="#" class="news-link">Xem chi tiết</a>
+          </article>
+        </div>
+
+        <!-- Giả lập phân trang (tạm thời) -->
+        <div class="section-footer">
+          <p class="form-note">
+            * Các bài viết cũ hơn sẽ được sắp xếp theo từng năm và cập nhật dần.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Liên đoàn Ô tô Thể thao Việt Nam. Mọi quyền được bảo lưu.</p>
+      <p class="footer-links">
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <span>&middot;</span>
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const mainNav = document.querySelector('.main-nav');
+    navToggle.addEventListener('click', () => {
+      mainNav.classList.toggle('nav-open');
+    });
+  </script>
+</body>
+</html>
